@@ -1,0 +1,12 @@
+# Netlifyのビルド設定
+[build]
+  # ビルドを実行するコマンド
+  command = "npm run build"
+  # 公開するディレクトリ
+  publish = "dist"
+
+# シングルページアプリケーション(SPA)のためのリダイレクト設定
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
